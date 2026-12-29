@@ -1,0 +1,7 @@
+{
+  "version": "1.7.0",
+  "build": 8,
+  "file": "PDF-Notebook-Setup-1.7.0.exe",
+  "sha256": "d937f5bd32cbdc912a154e5537f6c3902ca83f313dcda51720e58d8040de11bc",
+  "notes": "Faster scrolling, whole pages, zoom buttons, two pages side by side, and a scrollbar."
+}
