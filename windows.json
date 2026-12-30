@@ -1,7 +1,7 @@
 {
-  "version": "1.8.0",
-  "build": 9,
-  "file": "PDF-Notebook-Setup-1.8.0.exe",
-  "sha256": "71116c9dd80204a2ec99b8b8f64d44c92f022d1bd5669ed57c5c4c5995115924",
-  "notes": "Open PDFs are listed at the side, and the bars are thinner."
+  "version": "1.9.0",
+  "build": 11,
+  "file": "PDF-Notebook-Setup-1.9.0.exe",
+  "sha256": "060f138a9bed9d91c58560f7b34a93e73a33166cd3daa0a60d53b4c210e9c85e",
+  "notes": "A red pointer, new papers and themes, and wider pages that keep your writing the same size."
 }
