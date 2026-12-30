@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
-  "build": 8,
-  "file": "PDF-Notebook-Setup-1.7.0.exe",
-  "sha256": "d937f5bd32cbdc912a154e5537f6c3902ca83f313dcda51720e58d8040de11bc",
-  "notes": "Faster scrolling, whole pages, zoom buttons, two pages side by side, and a scrollbar."
+  "version": "1.8.0",
+  "build": 9,
+  "file": "PDF-Notebook-Setup-1.8.0.exe",
+  "sha256": "71116c9dd80204a2ec99b8b8f64d44c92f022d1bd5669ed57c5c4c5995115924",
+  "notes": "Open PDFs are listed at the side, and the bars are thinner."
 }
